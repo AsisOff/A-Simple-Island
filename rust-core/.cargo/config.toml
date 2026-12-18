@@ -1,0 +1,4 @@
+# Linker/CC are injected by build-apk.sh from the installed NDK;
+# this workspace file only pins the Android ABIs we ship.
+[target.aarch64-linux-android]
+[target.x86_64-linux-android]

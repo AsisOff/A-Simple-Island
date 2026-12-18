@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A Simple Island</string>
+    <string name="media_listener_label">Multimedia de A Simple Island</string>
+
+    <!-- Pestañas -->
+    <string name="tab_island">Isla</string>
+    <string name="tab_library">Biblioteca</string>
+    <string name="tab_settings">Ajustes</string>
+
+    <!-- Idioma -->
+    <string name="language_title">Idioma</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_english">English</string>
+
+    <!-- Pantalla principal -->
+    <string name="home_no_session_title">Sin sesión multimedia</string>
+    <string name="home_no_session_desc">Reproduce algo en Firefox o en cualquier reproductor que publique una sesión multimedia de Android y aparecerá aquí y en la isla.</string>
+    <string name="unknown_title">Sin título</string>
+    <string name="other_sessions">Otras sesiones activas</string>
+    <string name="use">Usar</string>
+    <string name="permissions">Permisos</string>
+    <string name="perm_listener_title">Acceso a notificaciones</string>
+    <string name="perm_listener_desc">Imprescindible para descubrir sesiones multimedia de otras apps vía NotificationListenerService.</string>
+    <string name="open_settings">Abrir ajuste</string>
+    <string name="perm_overlay_title">Mostrar sobre otras apps</string>
+    <string name="perm_overlay_desc">Permite dibujar la isla flotante encima de Firefox y del resto de aplicaciones.</string>
+    <string name="allow">Permitir</string>
+    <string name="perm_notif_title">Permiso de notificaciones propias</string>
+    <string name="perm_notif_desc">Para la notificación del reproductor local (Android 13+). Las notificaciones de otras apps no se solicitan.</string>
+    <string name="request">Solicitar</string>
+    <string name="perm_media_title">Música en el dispositivo</string>
+    <string name="perm_media_desc">READ_MEDIA_AUDIO escanea la biblioteca con MediaStore. Sin él, la biblioteca funciona solo con archivos importados por el selector del sistema.</string>
+    <string name="perm_usage_title">Acceso a uso (detección juego/video)</string>
+    <string name="perm_usage_desc">Necesario para detectar el paquete en primer plano y ocultar la isla mientras una app de juego o video está visible.</string>
+    <string name="floating_island">Isla flotante</string>
+    <string name="floating_island_desc">Muestra la cápsula sobre otras aplicaciones.</string>
+    <string name="privacy_note">Privacidad: sin Internet, sin analíticas ni telemetría. Los metadatos nunca salen del dispositivo.</string>
+    <string name="granted">Concedido</string>
+    <string name="not_granted">No concedido</string>
+    <string name="coming_soon_title">¡Próximamente, traeré más opciones!</string>
+    <string name="coming_soon_desc">Más formas de personalizar A Simple Island llegarán en futuras actualizaciones.</string>
+
+    <!-- Biblioteca -->
+    <string name="library_all">Todas</string>
+    <string name="library_favorites">Favoritos</string>
+    <string name="library_imported">Importados</string>
+    <string name="add_files">Añadir archivos</string>
+    <string name="library_empty">Sin canciones todavía. Concede el permiso de música o usa «Añadir archivos» (selector del sistema, sin acceso total al almacenamiento).</string>
+
+    <!-- Ajustes -->
+    <string name="settings_appearance">Apariencia</string>
+    <string name="background">Fondo</string>
+    <string name="bg_dark">Oscuro</string>
+    <string name="bg_light">Claro</string>
+    <string name="bg_pure_black">Negro puro</string>
+    <string name="bg_system">Predeterminado del sistema</string>
+    <string name="pure_black_hint">Negro puro: ideal para pantallas OLED/AMOLED (los píxeles negros se apagan). En LCD no ahorra energía.</string>
+    <string name="color_source">Fuente de color</string>
+    <string name="choice_app">Aplicación</string>
+    <string name="choice_system">Sistema</string>
+    <string name="color_wallpaper">Fondo de pantalla</string>
+    <string name="color_image">Imagen propia</string>
+    <string name="color_system_unavailable">«Sistema» requiere Android 12+ con colores dinámicos (Material You); este dispositivo no los expone.</string>
+    <string name="color_wallpaper_ok">Paleta tomada del fondo de pantalla del sistema.</string>
+    <string name="color_wallpaper_unavailable">El sistema no expone la paleta del fondo (posible fondo animado u OEM sin soporte): se usa la paleta por defecto.</string>
+    <string name="color_image_ok">Colores extraídos de tu imagen, procesada localmente.</string>
+    <string name="color_app_hint">El acento manual se usa cuando la fuente de color es «Aplicación».</string>
+    <string name="typography">Tipografía</string>
+    <string name="typography_hint">Sistema usa la fuente por defecto de Android: respeta la escala de fuente (sp) y la personalización del fabricante cuando el sistema la expone a las apps.</string>
+    <string name="adapt_artwork">Color según portada</string>
+    <string name="adapt_artwork_desc">Adapta el acento de la isla al arte del álbum cuando existe.</string>
+    <string name="accent_color">Color de acento</string>
+    <string name="crystal_intensity">Intensidad del cristal: %1$d%%</string>
+    <string name="blur_unavailable_hint">Blur de fondo real: no disponible en overlay de Service (sin instancia Window); el material es translúcido con reflejos y borde luminoso dentro de la cápsula.</string>
+    <string name="specular_highlights">Reflejos especulares</string>
+    <string name="edge_brightness">Brillo de bordes</string>
+    <string name="corner_radius">Radio de esquinas (expandida): %1$d dp</string>
+    <string name="island_size">Tamaño de la isla: %1$d%%</string>
+    <string name="top_margin">Margen superior (dp, 0..3): %1$d</string>
+    <string name="animations">Animaciones</string>
+    <string name="anim_none">Sin animación</string>
+    <string name="anim_reduced">Reducidas</string>
+    <string name="anim_full">Completas</string>
+    <string name="morph_speed">Velocidad del morph: %1$d%% (100%% = 400 ms)</string>
+    <string name="spring_engine">Motor de resorte (experimento)</string>
+    <string name="spring_engine_desc">Alternativa de temporización para comparar con las curvas Origin. Por defecto: curvas de 400 ms.</string>
+    <string name="spring_damping">Amortiguación del resorte: %1$d%% (menor = más rebote)</string>
+    <string name="behavior">Comportamiento</string>
+    <string name="island_style">Estilo de isla</string>
+    <string name="island_style_classic">Isla clásica</string>
+    <string name="island_style_camera">Isla negra integrada a la cámara (Experimental)</string>
+    <string name="island_style_camera_hint">Experimental: isla negra pura alineada al recorte de la cámara frontal. Depende de la compatibilidad del recorte/superposición del dispositivo; puede no alinearse perfectamente en todos.</string>
+    <string name="start_with_system">Iniciar con el sistema</string>
+    <string name="start_with_system_desc">Al reiniciar, solo restaura tus preferencias (Android 12+ prohíbe arrancar servicios en segundo plano desde el arranque).</string>
+    <string name="haptics">Vibraciones</string>
+    <string name="haptics_desc">Pequeña respuesta háptica al pulsar controles de la isla.</string>
+    <string name="auto_expand">Autoexpansión en reproducción</string>
+    <string name="auto_expand_desc">Si al iniciar una canción la isla se expande automáticamente. Por defecto: aparición compacta.</string>
+    <string name="detect_game_video">Detectar apps de juego/video</string>
+    <string name="detect_game_video_desc">Oculta la isla mientras una app de juego o video esté en primer plano (requiere acceso a uso).</string>
+    <string name="grace_times">Tiempos de gracia</string>
+    <string name="grace_hide_on_stop">Ocultar al detener la sesión (s)</string>
+    <string name="grace_pause">Pausa: gracia antes de ocultar (s)</string>
+    <string name="grace_buffer">Buffer: gracia antes de ocultar (s)</string>
+    <string name="grace_auto_close">Expandida: auto-cierre tras inactividad (s)</string>
+    <string name="crystal_transparency">Transparencia del cristal (0.2–1.0)</string>
+    <string name="custom_appearance">Apariencia personalizada</string>
+    <string name="custom_appearance_desc">Elige una imagen para generar un tema a partir de sus colores. Se procesa en el dispositivo y no sale de él.</string>
+    <string name="choose_image">Elegir imagen</string>
+    <string name="remove_image">Quitar imagen</string>
+    <string name="apply">Aplicar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="use_as_background">Usar como fondo de la app</string>
+    <string name="use_as_background_desc">La isla conserva su forma y contraste propios; la imagen solo viste la app.</string>
+    <string name="image_opacity">Opacidad de la imagen</string>
+    <string name="image_darken">Oscurecido para legibilidad</string>
+    <string name="image_blur">Desenfoque (Android 12+)</string>
+    <string name="image_apply_failed">No se pudo aplicar la imagen. Vuelve a elegirla.</string>
+    <string name="fit_crop">Recortar</string>
+    <string name="fit_adjust">Ajustar</string>
+    <string name="apps_detected">Aplicaciones detectadas / ocultas</string>
+    <string name="apps_detected_desc">Las marcadas se ignoran al buscar sesiones. La app elegida manualmente (%1$s) tiene prioridad sobre la selección automática.</string>
+    <string name="none_app">ninguna</string>
+    <string name="unpin_app">Quitar app fijada</string>
+    <string name="data">Datos</string>
+    <string name="clear_artwork_cache">Limpiar caché de portadas</string>
+    <string name="version_line">A Simple Island · versión %1$s</string>
+    <string name="about_permissions">Sin publicidad, analíticas ni red. Permisos: notificaciones (listener), superposición, música en el dispositivo, notificaciones propias, arranque y uso (detección de juegos/video). Nunca accesibilidad, micrófono, ubicación ni cámara.</string>
+    <string name="seconds_format">%1$s s</string>
+
+    <!-- Isla -->
+    <string name="island_open_source_app">Abrir app de origen</string>
+    <string name="players_title">Elegir reproductor</string>
+    <string name="add_player_package">Nombre de paquete (manual)</string>
+    <string name="add">Añadir</string>
+    <string name="player_auto">Automático</string>
+    <string name="player_active">Sesión activa</string>
+    <string name="player_inactive">Sin sesión activa</string>
+    <string name="choose_player">Elegir reproductor</string>
+    <string name="player_selected_no_session">Seleccionado: %1$s · sin sesión activa</string>
+    <string name="player_pinned_line">Reproductor: %1$s</string>
+    <string name="player_waiting_hint">Abre la app y reproduce algo; la isla se reconecta sola.</string>
+    <string name="close">Cerrar</string>
+</resources>
