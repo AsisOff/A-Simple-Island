@@ -1,10 +1,10 @@
 # A Simple Island
 
-*Yep, another Dynamic Island — but this one has a Rust core and takes up barely any space.*
+*Sí, otra Dynamic Island, pero esta incorpora componentes en Rust y está pensada para ser ligera.*
 
-A Simple Island es una aplicación para Android inspirada en Dynamic Island. Ofrece una isla interactiva y personalizable para controlar tu música, consultar lo que se está reproduciendo y acceder a funciones útiles sin complicaciones.
+A Simple Island es una aplicación para Android inspirada en Dynamic Island. Ofrece una isla interactiva y personalizable para controlar tu música, consultar lo que se está reproduciendo y acceder a funciones útiles desde una interfaz compacta.
 
-Está diseñada para ofrecer una experiencia ligera, compacta y cómoda de utilizar.
+Está desarrollada buscando un equilibrio entre fluidez, funcionalidad y consumo de recursos.
 
 ---
 
@@ -20,7 +20,7 @@ Está diseñada para ofrecer una experiencia ligera, compacta y cómoda de utili
 - **Personalización:** temas Claro, Oscuro y AMOLED, además de fondos personalizados.
 - **Idiomas:** interfaz disponible en español e inglés.
 - **Exclusiones de aplicaciones:** permite seleccionar aplicaciones sobre las que no deseas mostrar la isla.
-- **Detección automática de juegos:** función para ocultar la isla durante el uso de juegos y restaurarla al salir; todavía presenta limitaciones conocidas.
+- **Detección automática de juegos:** intenta ocultar la isla durante el uso de juegos y restaurarla al salir. Esta función todavía presenta problemas de fiabilidad.
 
 La compatibilidad y el comportamiento de algunas funciones dependen del dispositivo, la versión de Android y las modificaciones del fabricante.
 
@@ -35,7 +35,7 @@ Una parte importante de A Simple Island funciona localmente y no requiere conexi
 - Cambiar temas y personalizar su apariencia.
 - Guardar y utilizar configuraciones locales.
 - Consultar y controlar sesiones multimedia compatibles del dispositivo.
-- Detectar aplicaciones instaladas mediante información proporcionada por Android.
+- Detectar aplicaciones instaladas mediante la información proporcionada por Android.
 
 ### Funciones que pueden necesitar internet
 
@@ -45,13 +45,13 @@ Los servicios de música en streaming, como Spotify o YouTube Music, dependen de
 
 Que un reproductor externo pueda controlarse desde la isla no significa que su servicio de música funcione sin internet.
 
-## ¿Por qué Kotlin + Rust?
+## Tecnologías utilizadas
 
-A Simple Island combina dos tecnologías que se complementan.
+A Simple Island combina Kotlin y Rust para implementar diferentes partes de la aplicación.
 
 ### Kotlin
 
-Kotlin se utiliza para la integración principal con Android:
+Se utiliza para la integración principal con Android:
 
 - Interfaz y lógica de la aplicación.
 - Gestión de permisos y ciclo de vida.
@@ -61,11 +61,11 @@ Kotlin se utiliza para la integración principal con Android:
 
 ### Rust
 
-Rust se utiliza en módulos nativos específicos, integrados con Kotlin mediante JNI, para implementar lógica de bajo nivel donde resulta conveniente.
+Se utiliza en módulos nativos específicos, integrados con Kotlin mediante JNI, para implementar lógica de bajo nivel donde resulta conveniente.
 
-Rust aporta seguridad de memoria y permite mantener una separación entre determinados componentes nativos y la lógica principal de Android.
+Rust aporta seguridad de memoria y permite separar determinados componentes nativos de la lógica principal de Android.
 
-Esto no significa que toda la aplicación esté escrita en Rust ni que utilizar Rust haga automáticamente más rápida toda la aplicación. Cada tecnología se utiliza donde tiene sentido dentro de la arquitectura.
+No toda la aplicación está escrita en Rust ni su utilización hace automáticamente más rápida toda la aplicación. Cada tecnología se utiliza donde tiene sentido dentro de la arquitectura.
 
 ## Permisos
 
@@ -74,7 +74,7 @@ A Simple Island utiliza permisos de Android para proporcionar determinadas funci
 | Permiso | Para qué se utiliza |
 |---|---|
 | Mostrar sobre otras aplicaciones | Mostrar la isla flotante. |
-| Acceso a notificaciones / sesiones multimedia | Integrar controles de reproductores compatibles. |
+| Acceso a notificaciones y sesiones multimedia | Integrar controles de reproductores compatibles. |
 | Acceso de uso | Identificar aplicaciones en primer plano para las funciones de detección. |
 | Acceso a música y archivos de audio | Leer y reproducir música local. |
 | Notificaciones | Funciones del servicio multimedia cuando Android las requiere. |
@@ -86,22 +86,22 @@ La disponibilidad y el comportamiento de estos permisos pueden variar según la 
 ## Instalación
 
 1. Entra en la sección [Releases](https://github.com/AsisOff/A-Simple-Island/releases).
-2. Descarga el archivo APK de la versión que quieras instalar.
-3. Abre el APK desde tu dispositivo Android.
+2. Descarga el APK de la versión que quieras instalar.
+3. Abre el archivo desde tu dispositivo Android.
 4. Si Android lo solicita, autoriza la instalación desde esa fuente.
 5. Instala y abre A Simple Island.
-6. Concede los permisos necesarios para las funciones que quieras utilizar.
+6. Concede únicamente los permisos necesarios para las funciones que quieras utilizar.
 7. Configura el estilo de isla y personaliza su apariencia.
-8. **IMPORTANTE** :
-Si su android le bloquea la instalacion por que dice que pide permisos excesivos, puede desactivar momentaneamente Google Play Protect por unos momentos, y despues de la instalacion, activarlo
+
+**Seguridad:** si Android o Google Play Protect muestra una advertencia, no desactives la protección del dispositivo. Comprueba que descargaste el APK desde las Releases oficiales y verifica su SHA-256 antes de instalarlo.
 
 ### Actualizar una versión anterior
 
 - Descarga el APK de la nueva versión.
 - Instálalo sobre la versión anterior, sin desinstalarla.
-- Manteniendo el mismo identificador de aplicación y la misma firma, tus datos y preferencias deberían conservarse.
+- Si se mantiene el mismo identificador de aplicación y la misma firma, tus datos y preferencias deberían conservarse.
 
-**No desinstales la aplicación si deseas conservar su configuración.**
+**No desinstales la aplicación si deseas conservar tu configuración.**
 
 ## Información técnica
 
@@ -114,9 +114,12 @@ Si su android le bloquea la instalacion por que dice que pide permisos excesivos
 | Tecnologías | Kotlin + Rust |
 | Estado | Beta |
 | Distribución | APK |
-| Código fuente | Cerrado |
+| Código fuente | Público |
+| Licencia | Sin licencia (todos los derechos reservados) |
 
-**En caso de haber alguna actualizacion y se haya agregado una nueva funcionm o pedir otros permisos, etc, se documentara aqui en vez de la app, para que quede limpia**
+El repositorio es público para consultar el código. No se ha concedido una licencia de código abierto ni permisos generales para reutilizarlo, modificarlo o redistribuirlo.
+
+Los cambios de cada versión, las nuevas funciones y los requisitos de permisos se documentarán en las notas de la versión correspondiente, evitando llenar la aplicación de información innecesaria.
 
 ## Limitaciones conocidas
 
@@ -134,12 +137,14 @@ Los comentarios y reportes de errores reproducibles son bienvenidos.
 
 ## Una nota del creador
 
-A Simple Island es un proyecto que he desarrollado con mucho esfuerzo, curiosidad y ganas de experimentar.
+A Simple Island es un proyecto que desarrollé pensando tanto en dispositivos de recursos limitados como en equipos más potentes.
 
-Lamentablemente, por el momento será de código cerrado, pero taaal vez en un futuro no muy lejano comparta todo el código. 👀
+La idea es ofrecer una experiencia fluida y cómoda sin exigir demasiados recursos ni sacrificar innecesariamente la memoria RAM.
 
-Es un proyecto que todavía tiene mucho por mejorar, así que agradezco a cualquiera que decida probarlo, compartir su experiencia o reportar algún problema.
+Espero que cualquiera que decida probarla la disfrute. ¡Y solo puedo decir una cosa: jueguen con ella!
 
-¡Espero que sea de su agrado y que disfruten A Simple Island!
+Estoy abierto a comentarios, sugerencias, optimizaciones y reportes de errores. Cualquier aporte será bien recibido.
 
-**— Aspii, creator of A Simple Island.**
+**Contacto:** aspiOFF@proton.me
+
+**— Aspii, creador de A Simple Island.**
