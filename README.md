@@ -92,7 +92,7 @@ La disponibilidad y el comportamiento de estos permisos pueden variar según la 
 5. Instala y abre A Simple Island.
 6. Concede los permisos necesarios para las funciones que quieras utilizar.
 7. Configura el estilo de isla y personaliza su apariencia.
-8. **IMPORTANTE**
+8. **IMPORTANTE** :
 Si su android le bloquea la instalacion por que dice que pide permisos excesivos, puede desactivar momentaneamente Google Play Protect por unos momentos, y despues de la instalacion, activarlo
 
 ### Actualizar una versión anterior
@@ -115,6 +115,8 @@ Si su android le bloquea la instalacion por que dice que pide permisos excesivos
 | Estado | Beta |
 | Distribución | APK |
 | Código fuente | Cerrado |
+
+**En caso de haber alguna actualizacion y se haya agregado una nueva funcionm o pedir otros permisos, etc, se documentara aqui en vez de la app, para que quede limpia**
 
 ## Limitaciones conocidas
 
